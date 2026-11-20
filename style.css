@@ -1,0 +1,28 @@
+body {
+  background-color: #F2DFDA;
+  color: #3F2131;
+  padding: 24px;
+}
+
+h1 {
+  color: #A03B59;
+  font-family: Georgia, serif;
+}
+
+h2 {
+  color: #A03B59;
+}
+
+p {
+  color: #3F2131;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 760px;
+}
+
+section {
+  margin-bottom: 24px;
+}
