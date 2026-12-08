@@ -26,3 +26,80 @@ main {
 section {
   margin-bottom: 24px;
 }
+/* Keep spacing predictable across both pages. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+header,
+main,
+footer {
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+h1,
+h2 {
+  font-family: Georgia, serif;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+header {
+  margin-bottom: 2rem;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: #703047;
+  text-underline-offset: 0.2em;
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border: 1px solid #703047;
+  border-radius: 0.25rem;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  background-color: #703047;
+  color: #ffffff;
+}
+
+a:focus-visible {
+  outline: 3px solid #3f2131;
+  outline-offset: 4px;
+}
+
+footer {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #703047;
+}
